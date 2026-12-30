@@ -54,7 +54,7 @@ My development approach combines:
 ### 📁 NeoArchiveAI
 
 #### Enterprise Document Management System
-<img width="553" height="254" alt="image" src="https://github.com/user-attachments/assets/f9c3046a-babd-4271-a0be-28b4b94c4cd6" />
+<img width="1881" height="879" alt="image" src="https://github.com/user-attachments/assets/f9c3046a-babd-4271-a0be-28b4b94c4cd6" />
 
 
 <sub>VERSION 1.0.0 — RELEASED</sub>
